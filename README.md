@@ -1,7 +1,9 @@
-ActionBarSherlock
+# newsman
+
+newsman
 =================
 
-ActionBarSherlock is an standalone library designed to facilitate the use of
+newsman is an standalone library designed to facilitate the use of
 the action bar design pattern across all versions of Android through a single
 API.
 
@@ -12,7 +14,7 @@ will automatically be wrapped around the layout. This allows you to easily
 develop an application with an action bar for every version of Android from 2.x
 and up.
 
-**See http://actionbarsherlock.com for more information.**
+**See http://newsman.com for more information.**
 
 ![Example Image][3]
 
@@ -53,8 +55,8 @@ License
 
  [1]: http://android-developers.blogspot.com/2011/03/fragments-for-all.html
  [2]: http://developer.android.com/guide/topics/ui/actionbar.html
- [3]: http://actionbarsherlock.com/static/feature.png
- [4]: https://play.google.com/store/apps/details?id=com.actionbarsherlock.sample.demos
- [5]: https://play.google.com/store/apps/details?id=com.actionbarsherlock.sample.fragments
- [6]: https://play.google.com/store/apps/details?id=com.actionbarsherlock.sample.roboguice
- [7]: https://travis-ci.org/JakeWharton/ActionBarSherlock
+ [3]: http://newsman.com/static/feature.png
+ [4]: https://play.google.com/store/apps/details?id=com.newsman.sample.demos
+ [5]: https://play.google.com/store/apps/details?id=com.newsman.sample.fragments
+ [6]: https://play.google.com/store/apps/details?id=com.newsman.sample.roboguice
+ [7]: https://travis-ci.org/JakeWharton/newsman
